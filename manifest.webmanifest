@@ -1,0 +1,12 @@
+{
+  "name": "Libmag — Biblioteca pessoal",
+  "short_name": "Libmag",
+  "description": "Sua biblioteca pessoal, no seu ritmo.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ef",
+  "theme_color": "#33483d",
+  "icons": [{"src":"assets/libmag-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
